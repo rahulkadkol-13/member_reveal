@@ -31,9 +31,9 @@ export function DivisionGrid({
   };
 
   return (
-    <section id={id} className="mb-32 scroll-mt-28">
+    <section id={id} className="mb-16 scroll-mt-48 sm:mb-20 lg:mb-32 lg:scroll-mt-32">
       <SectionHeader label={label} />
-      <div className={`grid grid-cols-1 gap-12 md:grid-cols-3 ${columns}`}>
+      <div className={`grid grid-cols-1 gap-6 sm:gap-8 md:grid-cols-2 lg:gap-12 ${columns}`}>
         {divMembers.map((m) => {
           const isMatch = matches(m);
 

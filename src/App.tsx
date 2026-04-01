@@ -29,7 +29,7 @@ export default function App() {
       <HeroSection />
       <SearchBar value={searchQuery} onChange={setSearchQuery} />
 
-      <main className="mx-auto w-full max-w-[1440px] px-6 py-24 lg:px-10">
+      <main className="mx-auto w-full max-w-[1440px] px-4 py-12 sm:px-6 sm:py-16 lg:px-10 lg:py-24">
         <DivisionGrid
           id="technical"
           label="Technical_Division"
